@@ -26,7 +26,7 @@ class CyberLabApp(ctk.CTk):
         self.header = Header(self, self.toggle_sidebar)
         self.header.pack(fill="x")
 
-        self.sidebar = Sidebar(self)
+        self.sidebar = Sidebar(self, self.show_page)
         self.sidebar_visible = False
 
         self.content_frame = ctk.CTkFrame(
@@ -41,9 +41,7 @@ class CyberLabApp(ctk.CTk):
             expand=True
         )
 
-        self.home = Home(self.content_frame)
-
-        self.home.pack(fill="both", expand=True)
+        self.show_page("Início")
 
     def toggle_sidebar(self):
         if self.sidebar_visible:
@@ -56,3 +54,20 @@ class CyberLabApp(ctk.CTk):
                 before=self.content_frame
             )
             self.sidebar_visible = True
+
+    def show_page(self, page_name):
+        for widget in self.content_frame.winfo_children():
+            widget.destroy()
+
+        if page_name == "Início":
+            self.home = Home(self.content_frame, self.show_page)
+            self.home.pack(fill="both", expand=True)
+
+        else:
+            self.page_label = ctk.CTkLabel(
+                self.content_frame,
+                text=page_name,
+                font=("Segoe UI", 28, "bold")
+            )
+
+            self.page_label.pack(pady=40)

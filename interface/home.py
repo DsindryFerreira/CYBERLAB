@@ -13,7 +13,7 @@ from core.config import (
 
 class Home(ctk.CTkScrollableFrame):
 
-    def __init__(self, master):
+    def __init__(self, master, navigation_callback):
         super().__init__(
             master,
             fg_color=BACKGROUND_COLOR,
@@ -53,7 +53,8 @@ class Home(ctk.CTkScrollableFrame):
             title="Phishing Simulator",
             description="Aprenda a identificar mensagens fraudulentas e tentativas de phishing.",
             image_path=IMAGES_DIR / "phishing.png",
-            progress=0
+            progress=0,
+            command=lambda: navigation_callback("Phishing Simulator")
         )
 
         self.phishing_card.pack(
@@ -66,7 +67,8 @@ class Home(ctk.CTkScrollableFrame):
             self.container,
             title="Scam Detector",
             description="Analise mensagens suspeitas e identifique possíveis sinais de golpes digitais.",
-            image_path=IMAGES_DIR / "scam.png"
+            image_path=IMAGES_DIR / "scam.png",
+            command=lambda: navigation_callback("Scam Detector")
         )
 
         self.scam_card.pack(
@@ -78,7 +80,8 @@ class Home(ctk.CTkScrollableFrame):
             self.container,
             title="Password Lab",
             description="Avalie a força de senhas e aprenda boas práticas para proteger suas contas.",
-            image_path=IMAGES_DIR / "password.png"
+            image_path=IMAGES_DIR / "password.png",
+            command=lambda: navigation_callback("Password Lab")
         )
 
         self.password_card.pack(fill="x", pady=(0, 20))
@@ -88,7 +91,8 @@ class Home(ctk.CTkScrollableFrame):
             title="Cyber Challenges",
             description="Teste seus conhecimentos em segurança digital através de desafios interativos.",
             image_path=IMAGES_DIR / "challenges.png",
-            progress=0
+            progress=0,
+            command=lambda: navigation_callback("Cyber Challenges")
         )
 
         self. challenges_card.pack(fill="x", pady=(0, 20))
@@ -97,7 +101,8 @@ class Home(ctk.CTkScrollableFrame):
             self.container,
             title="Security Report",
             description="Acompanhe seu progresso, consulte seu desempenho e exporte relatórios.",
-            image_path=IMAGES_DIR / "report.png"
+            image_path=IMAGES_DIR / "report.png",
+            command=lambda: navigation_callback("Security Report")
         )
 
         self.report_card.pack(fill="x", pady=(0, 20))

@@ -14,7 +14,7 @@ from core.config import (
 
 class ModuleCard(ctk.CTkFrame):
 
-    def __init__(self, master, title, description, image_path=None, progress=None):
+    def __init__(self, master, title, description, image_path=None, progress=None, command=None):
         super().__init__(
             master,
             width=600,
@@ -102,7 +102,8 @@ class ModuleCard(ctk.CTkFrame):
             text="Acessar módulo",
             fg_color=PRIMARY_COLOR,
             font=(FONT_FAMILY, 14, "bold"),
-            height=40
+            height=40,
+            command=command
         )
 
         self.acces_button.pack(

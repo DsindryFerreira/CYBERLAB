@@ -11,7 +11,7 @@ from core.config import (
 
 class Sidebar(ctk.CTkFrame):
     
-    def __init__(self, master):
+    def __init__(self, master, navigation_callback):
         super().__init__(
             master,
             width=SIDEBAR_WIDTH,
@@ -53,7 +53,8 @@ class Sidebar(ctk.CTkFrame):
                 text_color=TEXT_COLOR,
                 font=(FONT_FAMILY, 14),
                 anchor="w",
-                corner_radius=8
+                corner_radius=8,
+                command=lambda page=item: navigation_callback(page)
             )
 
             button.pack(fill="x", padx=12, pady=4)
