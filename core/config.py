@@ -1,3 +1,5 @@
+from pathlib import Path
+
 APP_NAME = "CYBERLAB"
 APP_VERSION = "1.0.0"
 
@@ -36,3 +38,8 @@ FONT_SIZE_SMALL = 12
 PADDING = 20
 CORNER_RADIUS = 12
 SIDEBAR_WIDTH = 240
+
+# Caminhos do projeto
+BASE_DIR = Path(__file__).resolve().parent.parent
+ASSETS_DIR = BASE_DIR / "assets"
+IMAGES_DIR = ASSETS_DIR / "images"
