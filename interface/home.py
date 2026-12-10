@@ -1,6 +1,7 @@
 import customtkinter as ctk
 
 from interface.module_card import ModuleCard
+from core.storage import Storage
 
 from core.config import (
     BACKGROUND_COLOR,
@@ -21,6 +22,8 @@ class Home(ctk.CTkScrollableFrame):
         )
 
         self._parent_canvas.configure(yscrollincrement=10)
+
+        self.storage = Storage()
 
         self.container = ctk.CTkFrame(
             self,
@@ -53,7 +56,7 @@ class Home(ctk.CTkScrollableFrame):
             title="Phishing Simulator",
             description="Aprenda a identificar mensagens fraudulentas e tentativas de phishing.",
             image_path=IMAGES_DIR / "phishing.png",
-            progress=0,
+            progress=self.storage.get_best_score("phishing") / 100,
             command=lambda: navigation_callback("Phishing Simulator")
         )
 
@@ -91,7 +94,7 @@ class Home(ctk.CTkScrollableFrame):
             title="Cyber Challenges",
             description="Teste seus conhecimentos em segurança digital através de desafios interativos.",
             image_path=IMAGES_DIR / "challenges.png",
-            progress=0,
+            progress=self.storage.get_best_score("challenges") / 100,
             command=lambda: navigation_callback("Cyber Challenges")
         )
 

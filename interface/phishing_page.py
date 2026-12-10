@@ -1,6 +1,7 @@
 import customtkinter as ctk
 
 from core.phishing import PhishingSimulator
+from core.storage import Storage
 
 from core.config import (
     BACKGROUND_COLOR,
@@ -29,6 +30,7 @@ class PhishingPage(ctk.CTkScrollableFrame):
 
         self.navigation_callback = navigation_callback
         self.simulator = PhishingSimulator()
+        self.storage = Storage()
 
         self.create_widgets()
         self.load_scenario()
@@ -333,6 +335,15 @@ class PhishingPage(ctk.CTkScrollableFrame):
         score = self.simulator.score
         total = self.simulator.get_total_scenarios()
         percentage = self.simulator.get_percentage()
+
+        self.storage.save_result(
+            "phishing", 
+            {
+                "score": score,
+                "total": total,
+                "percentage": percentage
+            }
+        )
 
         self.result_title = ctk.CTkLabel(
             self.container,
