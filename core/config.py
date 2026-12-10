@@ -43,3 +43,5 @@ SIDEBAR_WIDTH = 240
 BASE_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = BASE_DIR / "assets"
 IMAGES_DIR = ASSETS_DIR / "images"
+DATA_DIR = BASE_DIR / "data"
+PHISHING_DATA_PATH = DATA_DIR / "phishing_scenarios.json"

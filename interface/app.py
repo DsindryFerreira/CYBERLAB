@@ -3,6 +3,7 @@ import customtkinter as ctk
 from interface.header import Header
 from interface.sidebar import Sidebar
 from interface.home import Home
+from interface.phishing_page import PhishingPage
 
 from core.config import (
     APP_NAME,
@@ -62,6 +63,17 @@ class CyberLabApp(ctk.CTk):
         if page_name == "Início":
             self.home = Home(self.content_frame, self.show_page)
             self.home.pack(fill="both", expand=True)
+
+        elif page_name == "Phishing Simulator":
+            self.phishing_page = PhishingPage(
+                self.content_frame,
+                self.show_page
+            )
+
+            self.phishing_page.pack(
+                fill="both",
+                expand=True
+            )
 
         else:
             self.page_label = ctk.CTkLabel(

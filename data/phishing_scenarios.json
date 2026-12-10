@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "type": "E-mail",
+        "sender": "suporte@banco-seguranca.example.net",
+        "subject": "Sua conta será bloqueada!",
+        "message": "Identificamos uma irregularidade em sua conta. Confirme seus dados imediatamente para evitar o bloqueio do seu acesso.",
+        "is_phishing": true,
+        "explanation": "A ameaça de bloqueio, a urgência e a solicitação de dados são sinais de phishing. Verifique qualquer irregularidade diretamente pelo aplicativo oficial do banco."
+    },
+    {
+        "id": 2,
+        "type": "E-mail",
+        "sender": "biblioteca@escola.example.com",
+        "subject": "Lembrete de devolução",
+        "message": "Olá! O prazo de devolução do livro que você retirou na biblioteca termina amanhã. Caso necessário, procure a biblioteca pessoalmente.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, a mensagem corresponde a uma atividade esperada e não solicita informações confidenciais, pagamentos ou acesso a links."
+    },
+    {
+        "id": 3,
+        "type": "SMS",
+        "sender": "Remetente desconhecido",
+        "subject": "Encomenda retida",
+        "message": "Sua encomenda está aguardando o pagamento de uma taxa adicional para liberação. A mensagem contém um link de pagamento fictício.",
+        "is_phishing": true,
+        "explanation": "Cobranças inesperadas relacionadas a encomendas são comuns em golpes digitais. Consulte o rastreamento diretamente no site ou aplicativo oficial da transportadora."
+    },
+    {
+        "id": 4,
+        "type": "E-mail",
+        "sender": "pedidos@loja.example.com",
+        "subject": "Confirmação de pedido",
+        "message": "Sua compra realizada hoje foi confirmada. Você pode acompanhar o andamento do pedido acessando sua conta no aplicativo da loja.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, o usuário realmente realizou uma compra. A mensagem é esperada e orienta a consultar o pedido diretamente pelo aplicativo conhecido."
+    },
+    {
+        "id": 5,
+        "type": "E-mail",
+        "sender": "premios@promocao.example.net",
+        "subject": "Você foi premiado!",
+        "message": "Você recebeu uma notificação de prêmio de um sorteio do qual não participou. O remetente solicita uma taxa antecipada para liberar o benefício.",
+        "is_phishing": true,
+        "explanation": "Prêmios inesperados e cobranças antecipadas são sinais de fraude. Desconfie de benefícios oferecidos sem participação prévia."
+    },
+    {
+        "id": 6,
+        "type": "E-mail",
+        "sender": "ti@empresa.example.com",
+        "subject": "Manutenção programada",
+        "message": "Informamos que o sistema interno ficará indisponível no domingo, das 8h às 12h, devido a uma manutenção programada. Nenhuma ação é necessária.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, trata-se de uma comunicação interna legítima. A mensagem é informativa e não solicita credenciais ou outras ações sensíveis."
+    },
+    {
+        "id": 7,
+        "type": "E-mail",
+        "sender": "seguranca@conta-acesso.example.net",
+        "subject": "Atualização obrigatória de senha",
+        "message": "O remetente informa que sua senha expirou e solicita que você forneça a senha atual por meio de um formulário externo.",
+        "is_phishing": true,
+        "explanation": "Solicitações inesperadas de senhas em formulários externos são perigosas. Alterações de senha devem ser realizadas diretamente nas configurações oficiais da conta."
+    },
+    {
+        "id": 8,
+        "type": "SMS",
+        "sender": "Clinica Exemplo",
+        "subject": "Lembrete de consulta",
+        "message": "Lembramos que sua consulta previamente agendada ocorrerá amanhã às 14h. Em caso de dúvidas, entre em contato pelo telefone que você já possui.",
+        "is_phishing": false,
+        "explanation": "A mensagem corresponde a um compromisso conhecido e recomenda utilizar um canal de contato previamente estabelecido."
+    },
+    {
+        "id": 9,
+        "type": "Mensagem instantânea",
+        "sender": "Contato desconhecido",
+        "subject": "Oportunidade de emprego",
+        "message": "Um recrutador desconhecido oferece uma vaga com remuneração elevada, sem entrevista, e solicita pagamento para participar do processo seletivo.",
+        "is_phishing": true,
+        "explanation": "Ofertas de emprego com benefícios exagerados e cobranças antecipadas podem indicar fraude. Pesquise a empresa e confirme a existência da vaga por canais oficiais."
+    },
+    {
+        "id": 10,
+        "type": "E-mail",
+        "sender": "eventos@instituicao.example.org",
+        "subject": "Inscrição confirmada",
+        "message": "Sua inscrição no evento em que você se cadastrou foi confirmada. As informações sobre a programação estão disponíveis no portal da instituição.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, a confirmação é esperada e não solicita informações sensíveis. O usuário pode consultar diretamente o portal que já conhece."
+    },
+    {
+        "id": 11,
+        "type": "Mensagem instantânea",
+        "sender": "Suposto suporte técnico",
+        "subject": "Problema de segurança",
+        "message": "Um contato não solicitado afirma que seu computador está infectado e pede autorização para acessar remotamente o dispositivo.",
+        "is_phishing": true,
+        "explanation": "Golpistas podem se passar por profissionais de suporte técnico. Nunca conceda acesso remoto a desconhecidos que entram em contato sem solicitação."
+    },
+    {
+        "id": 12,
+        "type": "E-mail",
+        "sender": "seguranca@servico.example.com",
+        "subject": "Novo acesso à sua conta",
+        "message": "Detectamos um acesso recente à sua conta. Caso não reconheça essa atividade, abra diretamente o aplicativo e consulte suas configurações de segurança.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, o aviso é legítimo. A orientação é verificar a atividade diretamente no aplicativo, sem fornecer senhas ou seguir links recebidos."
+    },
+    {
+        "id": 13,
+        "type": "Mensagem instantânea",
+        "sender": "Número desconhecido",
+        "subject": "Pedido de ajuda financeira",
+        "message": "Uma pessoa afirma ser um familiar que trocou de número e solicita uma transferência bancária urgente, sem confirmar sua identidade.",
+        "is_phishing": true,
+        "explanation": "A impersonação de familiares explora a confiança e a urgência. Confirme a identidade da pessoa utilizando um número de telefone que você já conhece."
+    },
+    {
+        "id": 14,
+        "type": "E-mail",
+        "sender": "financeiro@provedor.example.com",
+        "subject": "Lembrete de vencimento",
+        "message": "Sua mensalidade habitual vence amanhã. Para consultar a fatura, acesse diretamente a área do cliente no aplicativo oficial.",
+        "is_phishing": false,
+        "explanation": "Neste cenário, a cobrança corresponde a um serviço contratado. Consultar a fatura pelo aplicativo oficial é mais seguro do que utilizar links recebidos."
+    },
+    {
+        "id": 15,
+        "type": "E-mail",
+        "sender": "atendimento@banc0.example.com",
+        "subject": "Verificação cadastral",
+        "message": "O remetente solicita a confirmação de informações bancárias. O domínio oficial conhecido pelo usuário é banco.example.com.",
+        "is_phishing": true,
+        "explanation": "Observe que o remetente utiliza o número zero no lugar da letra O em banc0. Pequenas alterações em domínios podem indicar tentativas de falsificação de identidade."
+    }
+]
